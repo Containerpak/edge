@@ -4,7 +4,7 @@
   "name": "Microsoft Edge",
   "description": "Microsoft Edge web browser.",
   "version": "153.0.4234.32-1",
-  "image": "ghcr.io/containerpak/edge@sha256:44c66da34d85fbf8ecb071605e60eb1e98add02025cefcf366393b2b4cae67ec",
+  "image": "ghcr.io/containerpak/edge@sha256:d6ed6b7afeabb0ca624fb3eb6849ae96e3e36c53e183b2dbbd609587820dfab2",
   "runtime_sources": [
     {
       "name": "microsoft-edge-stable_153.0.4234.32-1_amd64.deb",
